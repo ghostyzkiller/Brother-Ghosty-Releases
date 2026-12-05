@@ -1,21 +1,11 @@
-# Brother Ghosty HQ-75 for Windows x64
+# Brother Ghosty
 
-Install Brother Ghosty for your Windows account. Open Headquarters for a PC check, or use the sidebar to review issues, drivers, RAM sessions and saved cases. The app and the setup wizard support English and Arabic.
+## Windows x64 update HQ-76
 
-## Optional local AI
+- Local AI can select from 14 verified CPU backends, including a baseline x64 option for PCs with different instruction sets. Models run locally on the CPU.
+- Model settings now show when the weights are installed. A failed answer offers recovery guidance for the cause Ghosty detected.
+- The Windows title bar uses the app colors, the Ghosty icon and the name Brother Ghosty. Find Show workspace folder under Settings → Workspace details and Windows integrity checks under Advanced → Repair Center.
 
-Choose **Skip for now** to finish setup offline. Choose **Download 4B Fast** for a separate 2.50 GB download of Qwen3-4B (Q4_K_M). You can also set up the model later in Local AI. Brother Ghosty verifies the model file before use. A verified copy in the installed app’s model folder can be reused.
+Install this version over HQ-75. Existing cases, settings and downloaded models stay in your Windows profile. The 4B download is optional. If you already installed 8B, select Skip for now in the installer and retry your question after opening the app.
 
-## Existing cases
-
-A fresh installation starts with a local workspace. To open records saved in a different workspace, use **Open an existing Brother Ghosty workspace** from the Windows Start menu and choose its folder. Program updates and uninstallation preserve saved workspaces and downloaded models.
-
-## Download
-
-Download **BrotherGhosty-HQ75-Setup-x64.exe**. **SHA256SUMS.txt** contains its checksum. You can verify it in PowerShell:
-
-```powershell
-Get-FileHash .\BrotherGhosty-HQ75-Setup-x64.exe -Algorithm SHA256
-```
-
-This installer is unsigned. Windows may display an unknown-publisher message.
+The installer is unsigned. The included SHA-256 checksum identifies this build.
